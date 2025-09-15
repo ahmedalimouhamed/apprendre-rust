@@ -1,0 +1,1 @@
+/home/fedora/apprendre-rust/mini-projet-2/target/debug/bibliotheque: /home/fedora/apprendre-rust/mini-projet-2/src/lib.rs /home/fedora/apprendre-rust/mini-projet-2/src/main.rs /home/fedora/apprendre-rust/mini-projet-2/src/models/livre.rs /home/fedora/apprendre-rust/mini-projet-2/src/models/membre.rs /home/fedora/apprendre-rust/mini-projet-2/src/models/mod.rs

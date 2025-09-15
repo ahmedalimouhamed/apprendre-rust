@@ -1,0 +1,1 @@
+FlatMap<std::slice::Iter<'_, Emprunteur<'_>>, Copied<std::slice::Iter<'_, &str>>, {closure@src/main.rs:61:23: 61:26}>
